@@ -414,6 +414,26 @@
         "name": "ufilmizle"
     },
     {
+        "iconUrl": "https://www.google.com/s2/favicons?domain=vavoo.to&sz=%size%",
+        "fileHash": "sha256-69e740888c07645c4b29d2106ac789b2f11f4e6b54a1d4d238f683e218aa490e",
+        "apiVersion": 1,
+        "repositoryUrl": "https://github.com/ishakfdn3-ship-it/cloudstream-Deneme-",
+        "fileSize": 20801,
+        "status": 3,
+        "language": "tr",
+        "authors": [
+            "Ad"
+        ],
+        "tvTypes": [
+            "Live"
+        ],
+        "version": 1,
+        "internalName": "Vavoo.to",
+        "description": "Vavoo.to canl\u0131 kanal listesi. Public live2 JSON indeksinden Live kaynaklar\u0131 listeler.",
+        "url": "https://raw.githubusercontent.com/ishakfdn3-ship-it/cloudstream-Deneme-/builds/Vavoo.to.cs3",
+        "name": "Vavoo.to"
+    },
+    {
         "iconUrl": "https://www.google.com/s2/favicons?domain=webteizle2.com&sz=%size%",
         "fileHash": "sha256-1319e6b10e639e240f2f675adaad96efe14d6468ede16eb8f286daa7b101bbd6",
         "apiVersion": 1,
